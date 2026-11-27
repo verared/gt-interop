@@ -1,11 +1,11 @@
 {
   "schema": "gerarion-export-manifest/1",
   "module": "gt-interop",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "maturity": "stable",
   "source_repo": "verared/gerarion",
-  "source_tag": "v3.3.0",
-  "source_commit": "7d4bf95f29956888f6f19590ae2b024125828d12",
+  "source_tag": "v3.4.0",
+  "source_commit": "277f99118e23388fd84afecbd47a4f92805528e5",
   "dependencies": {
     "gt-core": ">=3.2.0,<4.0.0",
     "gt-tcj": ">=3.2.0,<4.0.0"
@@ -17,9 +17,9 @@
     "LICENSES/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
     "LICENSES/MIT.txt": "757fbdb81df81bd060d17276424bd4fc26269e780599988c3ce8fba4260b0b20",
     "NOTICE": "6af3a8bb6fe83f1b2d2f3d76528ab1f2b8e56da842c1de81673385821513e835",
-    "README.es.md": "bc9d1f941735855283ff3c471cb4c90486501e97d99b330de52c7bee06952dca",
-    "README.md": "713cb3960c8557c1d126a0847e326d4bdf8d83bcdd5c81a03b246e457417cd8d",
-    "REUSE.toml": "de6f79868e763abac45882d59ff1b4aa191a0efae0c0aa7c1e2e79041e9ba43f",
+    "README.es.md": "155f45d32bead07426cff4ad38c0403e5987f7fb21d586f70631dcf0f8c705b2",
+    "README.md": "756ec54c3911728e66fbc5303ba0eec7cf8929c32cc7087de9da5a1d3743c6d2",
+    "REUSE.toml": "a7fbd2a38d80234298c5db37587bd5de875248c4498fd63c5c6fa9d94fada4ec",
     "docs/specs/INTEROP.en.md": "d02dfe436bbe748c5a43011893f5d48733e95fd958977b8b44878f42c22aad72",
     "docs/specs/INTEROP.es.md": "2f77a08ea7380d301333cca6ee2f880ee84178e8b174b769681d04bf001f71c0",
     "src/gerarion/interop/__init__.py": "569b141d7cd3bd085ff67bb8cc5c95c242b9641dad171617f6bcd89100d2df99",

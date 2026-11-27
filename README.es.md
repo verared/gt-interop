@@ -1,6 +1,6 @@
 # Puentes con estándares heredados
 
-Parte de la suite de referencia **Gerarion** (verared/gerarion `v3.3.0`,
+Parte de la suite de referencia **Gerarion** (verared/gerarion `v3.4.0`,
 Gerarion Universal Standard). Este directorio es un **paquete de
 exportación** listo para publicarse (o consumirse) como repositorio
 satélite `verared/gt-interop`; conserva las rutas relativas del repositorio
@@ -12,18 +12,18 @@ Conversión exacta y auditable entre GUS y RFC 3339 / ISO 8601 / Unix, y el perf
 
 ## Estado normativo
 
-- **Estable (RFC 3339) / Experimental (RFC 3161)** (`maturity: stable`) — línea base `v3.3.0` (aritmética y vectores
+- **Estable (RFC 3339) / Experimental (RFC 3161)** (`maturity: stable`) — línea base `v3.4.0` (aritmética y vectores
   congelados: GUS v3.0.0).
 - Especificación(es) incluida(s): `docs/specs/INTEROP.es.md`, `docs/specs/INTEROP.en.md`
 - Manifiesto de integridad verificable: [`EXPORT-MANIFEST.json`](EXPORT-MANIFEST.json)
-- Matriz oficial de compatibilidad: [`COMPATIBILITY.md`](https://github.com/verared/gerarion/blob/v3.3.0/COMPATIBILITY.md)
+- Matriz oficial de compatibilidad: [`COMPATIBILITY.md`](https://github.com/verared/gerarion/blob/v3.4.0/COMPATIBILITY.md)
 
 ## Las 5 Garantías de Distribución
 
 | # | Garantía | Mecanismo verificable |
 |---|---|---|
 | 1 | **Integridad SHA-256** | Mapa `files` en [`EXPORT-MANIFEST.json`](EXPORT-MANIFEST.json) verificado con `--verify-existing`. |
-| 2 | **Procedencia declarada** | Campos `source_repo`, `source_tag` (`v3.3.0`) y `source_commit` (SHA-1 de 40 caracteres). |
+| 2 | **Procedencia declarada** | Campos `source_repo`, `source_tag` (`v3.4.0`) y `source_commit` (SHA-1 de 40 caracteres). |
 | 3 | **Autenticidad de publicación** | Firma Ed25519 separada `EXPORT-MANIFEST.json.sig` verificable con `--trusted-pub-key` (sin autorreferencia). |
 | 4 | **Reproducibilidad** | Re-exportación determinista bit a bit desde el mismo `--source-commit`. |
 | 5 | **Conformidad funcional** | Suite de vectores normativos CC0 e integración cruzada en C11, Python y JavaScript. |
@@ -32,7 +32,7 @@ Conversión exacta y auditable entre GUS y RFC 3339 / ISO 8601 / Unix, y el perf
 
 - `gt-core` (*verared/gt-core*): tipos base y servicios del núcleo.
 - `gt-tcj` (*verared/gt-tcj*): módulo hermano de esta suite.
-Base común: `verared/gerarion` `v3.3.0`.
+Base común: `verared/gerarion` `v3.4.0`.
 
 ## Contenido
 
@@ -75,7 +75,7 @@ python3 tools/export_module.py --verify-existing /ruta/a/gt-interop --trusted-pu
 ## Contrato de sincronización con `verared/gerarion`
 
 Este paquete es **generado, no editado a mano**: se regenera byte a
-byte desde `verared/gerarion v3.3.0` con
+byte desde `verared/gerarion v3.4.0` con
 `python3 tools/export_module.py --module gt-interop --out <dir>`. La fuente
 de verdad normativa (especificaciones, vectores CC0, núcleos de
 referencia de las tres plataformas y la batería completa) permanece en
